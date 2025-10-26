@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Carte Proxy A",
+    "image": "https://tonsite.com/images/proxyA.jpg",
+    "url": "https://tonsite.com/produit/proxy-a",
+    "cartCount": 12
+  },
+  {
+    "name": "Carte Proxy B",
+    "image": "https://tonsite.com/images/proxyB.jpg",
+    "url": "https://tonsite.com/produit/proxy-b",
+    "cartCount": 9
+  },
+  {
+    "name": "Carte Proxy C",
+    "image": "https://tonsite.com/images/proxyC.jpg",
+    "url": "https://tonsite.com/produit/proxy-c",
+    "cartCount": 5
+  }
+]
